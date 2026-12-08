@@ -100,7 +100,7 @@ cv2.destroyAllWindows()
 ```
 
 ## OUTPUT:
-<img width="1470" height="790" alt="image" src="https://github.com/user-attachments/assets/67b9e6e6-a630-4ed2-986a-9f3035f51271" />
+<img width="634" height="380" alt="image" src="https://github.com/user-attachments/assets/ecbdf81a-5fdf-4c2b-8557-c9490c94388b" />
 
 
 ## GitHub Reference
